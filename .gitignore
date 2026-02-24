@@ -1,0 +1,5 @@
+# In Prod we use .env file to store environment variables, but we don't want to commit it to the repository for security reasons.
+#.env
+__pycache__/
+*.pyc
+.venv/
